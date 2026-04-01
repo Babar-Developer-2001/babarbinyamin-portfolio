@@ -1,0 +1,43 @@
+
+.aboutSection{
+    background-color: #FAF9FB;
+
+}
+.aboutSectionHeading{
+    color: #85533A;
+    
+}
+.detailsBox div p{
+  font-size: 19px;
+}
+
+
+/* 📱 Only Tablet (768px to 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  
+  /* Make main row vertical on tablet */
+  .aboutSection .mainRow {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Image full width */
+  .aboutSection .imgBox {
+    order: 1;
+    width: 100%;
+  }
+
+  /* Text full width */
+  .aboutSection .textBox {
+    order: 2;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  /* Details box full width and below */
+  .aboutSection .detailsBox {
+    order: 3;
+    width: 100%;
+    margin-top: 20px;
+  }
+}

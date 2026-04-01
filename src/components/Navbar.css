@@ -1,0 +1,94 @@
+.nav-item .nav-link{
+    color: black;
+    font-size: 21px;
+    font-weight: 450;
+}
+.logoPara{
+    font-size: 24px;
+    font-weight: 500;
+}
+.nav-item .nav-link:hover{
+  color: #e87532;  
+}
+.nav-link.dropdown-toggle.show{
+color: #e87532 !important;
+}
+.dropdown-item:hover{
+    color: #e87532 !important;
+    background-color: #fff !important;
+}
+.icons{
+    color: #6c6f72;
+    font-size: 22px;
+}
+.icons:hover{
+    color: #e87532;
+}
+
+
+
+
+/* Small Mobile */
+/* @media (max-width: 480px) {
+    .navbar .socialLinks,
+    nav .socialLinks,
+    .socialLinks {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        height: 0 !important;
+    }
+
+    .leftNav {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    .navbar {
+        justify-content: space-between !important;
+    }
+} */
+
+/* Mobile / Large Mobile */
+@media (max-width: 767px) {
+    /* .navbar .socialLinks,
+    nav .socialLinks,
+    .socialLinks {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+        height: 0 !important;
+    }
+
+    .leftNav {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    .navbar {
+        justify-content: space-between !important;
+        
+    } */
+ }
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991px) { 
+
+
+}
+
+/* Small Desktop / Laptop */
+@media (min-width: 992px) and (max-width: 1199px) { }
+
+/* Desktop */
+@media (min-width: 1200px) and (max-width: 1599px) { }
+
+/* Large / Extra Desktop */
+@media (min-width: 1600px) { }
+

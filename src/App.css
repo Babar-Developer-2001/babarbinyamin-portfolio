@@ -1,0 +1,11 @@
+.main-content{
+    padding-top: 100px;
+}
+.btn.backHomeIcon {
+  background-color: #e87532;
+  color: white;
+}
+.btn.backHomeIcon:hover {
+  background-color: #EB8951;
+  color: white;
+}

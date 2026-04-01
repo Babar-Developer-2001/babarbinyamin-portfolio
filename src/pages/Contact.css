@@ -1,0 +1,28 @@
+
+.contactHeading{
+    color: #85533A;
+}
+.lh-lg{
+    font-size: 18px;
+}
+.lh-lg svg{
+color: #e87532;
+    margin-right: 10px;
+    font-size: 20px;
+}
+.form-control:focus{
+      box-shadow: 0 0 0 0.2rem rgba(232, 117, 50, 0.25) !important;
+border: none;
+}
+.btn.contactBtn{
+    background-color: #e87532;
+    color: white;
+    font-weight: 500;
+    padding: 8px 14px;
+
+}
+
+.btn.contactBtn:hover{
+     background-color: #EB8951;
+    color: white;
+}

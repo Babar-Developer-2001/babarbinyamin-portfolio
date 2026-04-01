@@ -1,0 +1,62 @@
+.testimonialHeading {
+  color: #85533A;
+  
+}
+
+.testimonialSection {
+  background-color: #FAF9FB;
+}
+
+
+
+/* Custom Carousel Button Styles */
+.custom-carousel-btn {
+  position: absolute !important;
+  top: auto !important;
+  bottom: -60px !important; /* Position buttons below the carousel */
+  transform: translateY(0) !important;
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  border: none !important;
+  background-color: #EB8951 !important; /* Light beige color matching your design */
+  color: white !important;
+  font-size: 24px !important;
+  font-weight: bold !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease !important;
+}
+
+.custom-carousel-btn:hover {
+  background-color:  #e87532 !important;
+  color: white !important;
+}
+
+.custom-carousel-btn:focus {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.carousel-control-prev.custom-carousel-btn {
+  left: calc(50% - 60px) !important; /* Center and offset left */
+  right: auto !important;
+}
+
+.carousel-control-next.custom-carousel-btn {
+  right: calc(50% - 60px) !important; /* Center and offset right */
+  left: auto !important;
+}
+
+/* Hide default carousel control icons */
+.custom-carousel-btn .carousel-control-prev-icon,
+.custom-carousel-btn .carousel-control-next-icon {
+  display: none;
+}
+
+/* Add some bottom margin to the carousel container to make room for buttons */
+.carousel.slide {
+  margin-bottom: 80px;
+}

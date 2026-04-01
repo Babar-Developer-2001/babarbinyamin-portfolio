@@ -1,0 +1,23 @@
+.resumeHeading{
+    color: #85533A;
+    /* font-style: 42px !important;
+    font-weight: 650 !important; */
+}
+.btn.resumeBtn{
+    background-color: #e87532;
+    color: white;
+    font-weight: 500;
+    padding: 8px 14px; 
+}
+.btn.resumeBtn:hover{
+    background-color: #EB8951;
+    color: white;
+}
+.resumeDates{
+   color: #E87532;
+}
+
+
+.custom-border{
+    border-left: 2px solid #e87532;
+}

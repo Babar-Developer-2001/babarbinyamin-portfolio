@@ -1,0 +1,28 @@
+.projectHeading{
+     color: #85533A;
+  font-size: 42px;
+  font-weight: 650;
+}
+.btn.projectBtn{
+ background-color: #e87532;
+    color: white;
+    font-weight: 500;
+    padding: 8px 14px;  
+}
+.btn.projectBtn:hover{
+   background-color: #EB8951;
+    color: white;
+}
+
+
+.btn.projectBtn2{
+   background-color: #fff;
+    color: #e87532;
+    border-color: #E9CCBD!important;
+     font-weight: 500;
+     padding: 8px 14px;
+}
+.btn.projectBtn2:hover{
+ background-color: #e87532;
+    color: white;
+}

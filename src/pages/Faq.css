@@ -1,0 +1,26 @@
+.faqSection {
+  background-color: #faf9fb;
+}
+.faqHeading {
+  color: #85533a;
+}
+.accordion-button {
+  color: #e87532 !important;
+  font-weight: 600;
+  line-height: 24px;
+}
+.accordion-button:not(.collapsed) {
+  background-color: #fff !important ;
+}
+.accordion-button.collapsed {
+  background-color: #fff;
+}
+
+.accordion-body {
+  background-color: #fefbf8;
+  font-size: 18px;
+}
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(232, 117, 50, 0.25) !important;
+  border: none !important;
+}

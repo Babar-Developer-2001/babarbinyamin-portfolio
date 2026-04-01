@@ -1,0 +1,21 @@
+.serviceHeading{
+    color: #85533A;
+
+}
+.cardsImg{
+    width: 100%;
+    object-fit: cover;
+}
+.btn.serviceBtn{
+    background-color: #e87532;
+    color: white;
+    font-weight: 500;
+    padding: 8px 14px;
+
+}
+
+.btn.serviceBtn:hover{
+ background-color: white;
+    color: #e87532;
+    border: 1px solid #e87532;
+}

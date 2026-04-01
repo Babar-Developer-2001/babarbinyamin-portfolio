@@ -1,0 +1,45 @@
+.homeSection{
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+.homePara{
+    line-height: 30px;
+        font-size: 1.25rem;
+    margin-bottom: 1.9rem;
+}
+.numberSection p{
+    font-size: 18px;
+}
+.btn.heroBtn1{
+    background-color: #e87532;
+    color: white;
+    font-weight: 500;
+    padding: 8px 14px;
+
+}
+
+.btn.heroBtn1:hover{
+     background-color: #EB8951;
+    color: white;
+}
+
+.btn.heroBtn2{
+    background-color: #fff;
+    color: #e87532;
+    border-color: #E9CCBD!important;
+     font-weight: 500;
+     padding: 8px 14px;
+}
+
+.btn.heroBtn2:hover{
+ background-color: #e87532;
+    color: white;
+}
+
+.numberSection h2{
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.numberSection p{
+    margin-top: 10px;
+}
